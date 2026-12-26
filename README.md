@@ -1,0 +1,12 @@
+# Open-source apps
+
+A personal collection of apps, tools and directories. Select a project to open its repository, or [download the Excel catalog](https://github.com/nordicw0lf/open-source-apps/raw/refs/heads/main/Open_Source_Apps.xlsx) to sort and filter by category, license or date added.
+
+| Project | Category | What it does | License |
+| :--- | :--- | :--- | :--- |
+| [Freedive](https://github.com/LarryWg/freedive) | AI assistant | Give Pip voice or text instructions to carry out tasks in Android apps. You can watch each step and cancel pending actions. | MIT |
+| [WinRust](https://github.com/HuhDept/WinRust) | Windows tools | Replace the Windows taskbar, File Explorer, file search and Task Manager with tools written in Rust. | MIT or Apache-2.0 |
+| [Sidefind](https://github.com/SC136/sidefind) | Music directory | [Browse the directory](https://sidefind-music.vercel.app/) to find music players for streaming services, local files or a self-hosted server. | MIT |
+| [xtool](https://github.com/xtool-org/xtool) | Developer tools | Build, sign and install iOS apps from the command line on Linux, Windows with WSL or macOS. | MIT |
+
+The licenses above apply to each project's code. For Sidefind, the license covers the directory itself. Each music app has its own license.

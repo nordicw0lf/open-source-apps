@@ -4,6 +4,7 @@ A personal collection of apps, tools and directories. Select a project to open i
 
 | Project | Category | What it does | License |
 | :--- | :--- | :--- | :--- |
+| [1-wave](https://github.com/xskysharma/1-wave) | Music player | Stream music from YouTube Music and import playlists by link from Spotify, Apple Music and more. | GPL-3.0 |
 | [Plugged](https://github.com/TriptoAfsin/plugged) | Hardware tools | See which devices are connected and spot slow links, such as an SSD limited by its USB port. | AGPL-3.0-or-later |
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Trading research | Describe a trading strategy in plain English and ask an AI agent to test it against historical market data. | MIT |
 | [Freedive](https://github.com/LarryWg/freedive) | AI assistant | Give Pip voice or text instructions to carry out tasks in Android apps. You can watch each step and cancel pending actions. | MIT |

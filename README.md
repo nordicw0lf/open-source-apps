@@ -4,6 +4,7 @@ A personal collection of apps, tools and directories. Select a project to open i
 
 | Project | Category | What it does | License |
 | :--- | :--- | :--- | :--- |
+| [OpenScanner](https://github.com/chayanforyou/OpenScanner) | Document tools | Scan documents offline, extract text with OCR, edit PDFs and export to Word or images without ads or accounts. | GPL-3.0 |
 | [ToysRust](https://github.com/iagoesteevezz/toysRust) | Windows tools | A lightweight Rust alternative to Microsoft PowerToys with 42 utilities, including window layouts, key remapping and file tools. | MIT |
 | [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | AI education | Turn a topic or study materials into interactive lessons with AI teachers, narrated slides, quizzes and discussions. | MIT |
 | [1-wave](https://github.com/xskysharma/1-wave) | Music player | Stream music from YouTube Music and import playlists by link from Spotify, Apple Music and more. | GPL-3.0 |

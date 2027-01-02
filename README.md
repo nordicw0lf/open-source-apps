@@ -4,6 +4,7 @@ A personal collection of apps, tools and directories. Select a project to open i
 
 | Project | Category | What it does | License |
 | :--- | :--- | :--- | :--- |
+| [HourThreads](https://github.com/nordicw0lf/HourThreads) | Time tracking | Track work shifts across multiple jobs, estimate pay and review hours on Android, with offline storage and backups. | MIT |
 | [OpenScanner](https://github.com/chayanforyou/OpenScanner) | Document tools | Scan documents offline, extract text with OCR, edit PDFs and export to Word or images without ads or accounts. | GPL-3.0 |
 | [ToysRust](https://github.com/iagoesteevezz/toysRust) | Windows tools | A lightweight Rust alternative to Microsoft PowerToys with 42 utilities, including window layouts, key remapping and file tools. | MIT |
 | [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | AI education | Turn a topic or study materials into interactive lessons with AI teachers, narrated slides, quizzes and discussions. | MIT |
